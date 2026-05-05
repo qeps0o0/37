@@ -1,0 +1,15 @@
+{
+  "name": "praktika-3-7-deploy-git",
+  "version": "1.0.0",
+  "description": "Практическая работа 3.7: подготовка проекта к деплою и работа с Git",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "pg": "^8.11.5"
+  }
+}
